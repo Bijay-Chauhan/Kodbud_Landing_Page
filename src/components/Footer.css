@@ -1,0 +1,88 @@
+/* FOOTER */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 30px 8%;
+  margin-top: 80px;
+
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(10px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* COPYRIGHT TEXT */
+
+footer p {
+  font-size: 14px;
+  color: #cbd5e1;
+  letter-spacing: 0.5px;
+}
+
+/* SOCIAL ICON CONTAINER */
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+/* ICON STYLE */
+
+.socials svg {
+  font-size: 20px;
+  color: #cbd5e1;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.socials svg:hover {
+  color: #38bdf8;
+  transform: translateY(-4px) scale(1.1);
+}
+
+/* ICON GLOW EFFECT */
+
+.socials svg:hover {
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.6));
+}
+
+/* ================= */
+/* TABLET */
+/* ================= */
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+/* ================= */
+/* MOBILE */
+/* ================= */
+
+@media (max-width: 480px) {
+  footer {
+    padding: 25px 6%;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+
+  .socials {
+    gap: 18px;
+  }
+
+  .socials svg {
+    font-size: 22px;
+  }
+}

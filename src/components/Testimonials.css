@@ -1,0 +1,96 @@
+/* TESTIMONIAL SECTION */
+
+#testimonials {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+/* TITLE */
+
+#testimonials h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+
+#testimonials .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARD */
+
+#testimonials .card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 35px 30px;
+  border-radius: 15px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+#testimonials .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  border-color: #38bdf8;
+}
+
+/* TESTIMONIAL TEXT */
+
+#testimonials .card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+/* CLIENT NAME */
+
+#testimonials .card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+/* ================= */
+/* TABLET RESPONSIVE */
+/* ================= */
+
+@media (max-width: 900px) {
+  #testimonials .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= */
+/* MOBILE */
+/* ================= */
+
+@media (max-width: 600px) {
+  #testimonials {
+    padding: 80px 6%;
+  }
+
+  #testimonials h2 {
+    font-size: 28px;
+  }
+
+  #testimonials .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #testimonials .card {
+    padding: 30px 25px;
+  }
+}

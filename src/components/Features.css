@@ -1,0 +1,94 @@
+/* SECTION */
+
+.section {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+/* SECTION TITLE */
+
+.section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+/* GRID LAYOUT */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* FEATURE CARD */
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 40px 30px;
+
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* CARD HOVER EFFECT */
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  border-color: #38bdf8;
+}
+
+/* ICON */
+
+.icon {
+  font-size: 34px;
+  color: #38bdf8;
+  margin-bottom: 18px;
+}
+
+/* TITLE */
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ================= */
+/* TABLET RESPONSIVE */
+/* ================= */
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================= */
+/* MOBILE RESPONSIVE */
+/* ================= */
+
+@media (max-width: 600px) {
+  .section {
+    padding: 80px 6%;
+  }
+
+  .section h2 {
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card {
+    padding: 30px 25px;
+  }
+}
